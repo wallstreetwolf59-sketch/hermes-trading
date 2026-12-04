@@ -1,16 +1,16 @@
 {
-  "last_tick_at": 1796294949.3633752,
+  "last_tick_at": 1796368618.0059273,
   "consecutive_failures": 0,
   "asset": "BTC/USDT",
   "price_source": "kraken",
-  "last_price": 53255.6,
+  "last_price": 51364.0,
   "strategy_version": "04",
   "signal": {
-    "rsi": 15.24,
-    "rsi_prev": 12.67,
-    "price": 53255.6,
-    "ema_fast": 58784.39,
-    "ema_slow": 59863.56,
+    "rsi": 33.22,
+    "rsi_prev": 33.87,
+    "price": 51364.0,
+    "ema_fast": 55151.67,
+    "ema_slow": 58445.87,
     "fire": false,
     "reason": "trend filter: downtrend, no longs"
   },
